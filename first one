@@ -1,0 +1,30 @@
+
+<html>
+<head>
+    <title> Form </title>
+  
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend> Sign up</legend>
+                    <lable> username</lable>
+                    <input type="text"placeholder="enter full name"required>
+                    <label> email</label>
+                    <input type="emil">
+                    <label>date</label>
+                    <input type="date">
+                    <label>gender</label>
+                    <input type="radio"name"male"female>
+                    <label>country</label>
+                    <select>
+                        <option>UK</option>USA</option>
+                    </select>
+                    <lable>password</lable>
+                    <input type="password">
+                    <button>
+                    </fieldset>
+                </form>
+    </body>
+    </html>
+            
